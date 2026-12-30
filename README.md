@@ -1,6 +1,6 @@
 # Komentář k vyhlášce č. 347/2025 Sb., o zvláštní autorizaci k provádění posouzení nebo hodnocení podle zákona o ochraně přírody a krajiny
 
-Otevřený komentář k vyhlášce č. 347/2025 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; zvláštní autorizace, autorizovaná osoba, zkouška odborné způsobilosti, přihláška ke zkoušce, prodloužení autorizace, naturové posouzení, hodnocení vlivu závažného zásahu, zákon č. 114/1992 Sb.
+Otevřený komentář k vyhlášce č. 347/2025 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; zvláštní autorizace, autorizovaných osob, zkouška odborné způsobilosti, přihláška ke zkoušce, prodloužení autorizace, naturové posouzení, hodnocení vlivu závažného zásahu, zákon č. 114/1992 Sb.
 
 Konsolidované znění: dokument e-Sbírky `SB-2025-00347_2026-01-01`.
 
